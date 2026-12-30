@@ -106,6 +106,33 @@ test("keyboard search, private brands, details and recent history", async ({
   await field.click();
   await expect(page.locator(".recent").first()).toContainText("Jio");
 });
+test("open dropdowns follow the selected theme", async ({ page }) => {
+  const currency = page.getByLabel("Display currency");
+  await currency.selectOption("GBP");
+  for (const [theme, paper, ink] of [
+    ["dark", "rgb(22, 30, 41)", "rgb(241, 245, 250)"],
+    ["light", "rgb(255, 255, 255)", "rgb(21, 29, 43)"],
+  ]) {
+    await page.getByLabel(`Switch to ${theme} theme`).click();
+    await currency.click();
+    await expect(currency).toHaveCSS("color-scheme", theme);
+    const option = currency.locator("option").filter({ hasText: /^EUR$/ });
+    await expect(option).toHaveCSS("background-color", paper);
+    await expect(option).toHaveCSS("color", ink);
+    if (
+      await currency.evaluate(
+        (el) => getComputedStyle(el).appearance === "base-select",
+      )
+    ) {
+      await expect(option).toBeVisible();
+      await option.click();
+      await expect(currency).toHaveValue("EUR");
+      await currency.selectOption("GBP");
+    } else {
+      await page.keyboard.press("Escape");
+    }
+  }
+});
 test("currency, sorting, geography, sector and theme persist", async ({
   page,
 }) => {

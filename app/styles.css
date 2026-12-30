@@ -225,6 +225,46 @@ kbd {
   inset: 0;
   opacity: 0;
 }
+.select select,
+.select option {
+  color-scheme: inherit;
+  background-color: var(--paper);
+  color: var(--ink);
+}
+/* Keep the native touch picker and theme the desktop popup where supported. */
+@media (hover: hover) and (pointer: fine) {
+  @supports (appearance: base-select) and selector(::picker(select)) {
+    .select select,
+    .select select::picker(select) {
+      appearance: base-select;
+    }
+    .select select::picker(select) {
+      background: var(--paper);
+      color: var(--ink);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: 0 8px 24px #0002;
+      padding: 4px;
+      margin-block: 5px;
+      max-height: min(45vh, 320px);
+      max-width: calc(100vw - 24px);
+      overflow: auto;
+    }
+    .select option {
+      padding: 7px 10px;
+      border-radius: 5px;
+      white-space: normal;
+    }
+    .select option:checked {
+      background: var(--up);
+      color: var(--green);
+    }
+    .select option:is(:hover, :focus-visible) {
+      background: var(--border);
+      color: var(--ink);
+    }
+  }
+}
 .icon {
   justify-content: center;
   width: 34px;
