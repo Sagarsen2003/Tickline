@@ -1,5 +1,7 @@
 # Tickline API v1
 
+The [public demo](https://tickline-sagar.vercel.app/api/v1/health) serves simulated JSON snapshots by HTTP. The WebSocket and database-backed image routes are available on the self-hosted server.
+
 All routes are relative to `/api/v1`. REST uses GET and JSON. Queries accept URL-encoded parameters once each. JSON responses are uncached by HTTP intermediaries. Validated image routes allow time-limited private caching. The browser and server maintain their own caches.
 
 | Route | Query and response |
