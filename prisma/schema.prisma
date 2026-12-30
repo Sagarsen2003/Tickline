@@ -1,0 +1,172 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Company {
+  id                String          @id
+  legalName         String
+  displayName       String
+  country           String
+  region            String
+  sector            String
+  industry          String
+  description       String
+  website           String?
+  lei               String?
+  cik               String?
+  source            String?
+  logoUrl           String?
+  logoSource        String?
+  logoVerifiedAt    DateTime?
+  logoNextAttempt   DateTime?
+  logoAttempts      Int             @default(0)
+  logoBytes         Bytes?
+  logoType          String?
+  sharesOutstanding Decimal?
+  sharesAsOf        DateTime?
+  sharesSource      String?
+  aliases           String[]
+  active            Boolean         @default(true)
+  successorId       String?
+  listings          Listing[]
+  brands            Brand[]
+  reports           IndustryShare[]
+
+  @@index([logoNextAttempt])
+  @@index([lei])
+  @@index([cik])
+  @@index([region, country])
+  @@index([sector, industry])
+  @@index([displayName, id])
+}
+
+model Listing {
+  id                     String   @id
+  companyId              String
+  company                Company  @relation(fields: [companyId], references: [id])
+  ticker                 String
+  providerSymbol         String
+  exchange               String
+  market                 Exchange @relation(fields: [exchange], references: [code])
+  exchangeMic            String
+  nativeCurrency         String
+  quoteUnit              String
+  timezone               String
+  isPrimaryListing       Boolean
+  shareClass             String?
+  isin                   String?
+  segment                String?
+  source                 String?
+  depositaryReceiptRatio Decimal?
+  active                 Boolean  @default(true)
+  quote                  Quote?
+
+  @@unique([exchangeMic, ticker])
+  @@index([isin])
+  @@index([exchange, active])
+  @@index([companyId])
+  @@index([nativeCurrency, exchange])
+  @@index([providerSymbol])
+}
+
+model Brand {
+  website String?
+  id                  String          @id
+  brandName           String
+  logoUrl             String?
+  logoSource          String?
+  logoVerifiedAt      DateTime?
+  logoNextAttempt     DateTime?
+  logoAttempts        Int             @default(0)
+  logoBytes           Bytes?
+  logoType            String?
+  parentCompanyId     String?
+  parent              Company?        @relation(fields: [parentCompanyId], references: [id])
+  relationship        String
+  category            String
+  ownershipPercentage Decimal?
+  sourceUrl           String
+  verifiedAt          DateTime
+  hierarchy           String[]
+  reports             IndustryShare[]
+
+  @@index([logoNextAttempt])
+  @@index([parentCompanyId])
+  @@index([brandName])
+}
+
+model Quote {
+  listingId     String   @id
+  listing       Listing  @relation(fields: [listingId], references: [id])
+  lastPrice     Decimal
+  previousClose Decimal
+  dayHigh       Decimal
+  dayLow        Decimal
+  volume        Decimal
+  marketCap     Decimal?
+  currency      String
+  provider      String
+  dataMode      String
+  updatedAt     DateTime
+  receivedAt    DateTime
+  history       Json
+
+  @@index([updatedAt])
+}
+
+model IndustryShare {
+  id               String   @id
+  companyId        String?
+  company          Company? @relation(fields: [companyId], references: [id])
+  brandId          String?
+  brand            Brand?   @relation(fields: [brandId], references: [id])
+  sector           String
+  metricLabel      String
+  metricDefinition String
+  geography        String
+  sharePct         Decimal
+  periodLabel      String
+  periodStart      DateTime
+  periodEnd        DateTime
+  sourceLabel      String
+  sourceUrl        String
+  publishedAt      DateTime
+  verifiedAt       DateTime
+  status           String
+
+  @@index([sector, geography, periodStart])
+  @@index([companyId])
+}
+
+model FxRate {
+  baseCurrency  String
+  quoteCurrency String
+  rate          Decimal
+  provider      String
+  updatedAt     DateTime
+
+  @@id([baseCurrency, quoteCurrency])
+}
+
+model Exchange {
+  code              String    @id
+  mic               String    @unique
+  name              String
+  country           String
+  region            String
+  timezone          String
+  tradingCalendar   Json
+  supportedSessions String[]
+  listings          Listing[]
+}
+
+model SyncCursor {
+  provider  String   @id
+  cursor    String
+  updatedAt DateTime @default(now()) @updatedAt
+}

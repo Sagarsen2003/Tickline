@@ -1,0 +1,10 @@
+node_modules
+.next
+.cache
+.env*
+.git
+test-results
+playwright-report
+*.log
+*.tsbuildinfo
+Tickline-source.zip

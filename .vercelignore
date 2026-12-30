@@ -1,0 +1,15 @@
+.env*
+.cache/
+.next/
+node_modules/
+.git/
+test-results/
+playwright-report/
+*.tsbuildinfo
+*.log
+*.zip
+docs/
+tests/
+README.md
+Dockerfile
+compose.yaml

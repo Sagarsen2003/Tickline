@@ -1,0 +1,233 @@
+[
+  {
+    "id": "jio",
+    "brandName": "Jio",
+    "parentCompanyId": "reliance",
+    "relationship": "Indirect Ownership",
+    "category": "Energy",
+    "sourceUrl": "https://www.ril.com/ar2025-26/pdf/07_RIL_IAR_2025-26_Consolidated_22-05-26.pdf#page=80",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [
+      "Jio Platforms"
+    ],
+    "website": "https://jio.com"
+  },
+  {
+    "id": "westside",
+    "brandName": "Westside",
+    "parentCompanyId": "trent",
+    "relationship": "Controlled Brand",
+    "category": "Apparel",
+    "sourceUrl": "https://trentlimited.com/pages/fashion-lifestyle",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://westside.com"
+  },
+  {
+    "id": "zudio",
+    "brandName": "Zudio",
+    "parentCompanyId": "trent",
+    "relationship": "Controlled Brand",
+    "category": "Apparel",
+    "sourceUrl": "https://trentlimited.com/pages/fashion-lifestyle",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://zudio.com"
+  },
+  {
+    "id": "tanishq",
+    "brandName": "Tanishq",
+    "parentCompanyId": "titan",
+    "relationship": "Controlled Brand",
+    "category": "Luxury Goods",
+    "sourceUrl": "https://www.titancompany.in/our-brands/tanishq",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://tanishq.co.in"
+  },
+  {
+    "id": "youtube",
+    "brandName": "YouTube",
+    "parentCompanyId": "googl",
+    "relationship": "Indirect Ownership",
+    "category": "Information Technology",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [
+      "Google"
+    ],
+    "website": "https://youtube.com"
+  },
+  {
+    "id": "instagram",
+    "brandName": "Instagram",
+    "parentCompanyId": "meta",
+    "relationship": "Controlled Brand",
+    "category": "Information Technology",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://instagram.com"
+  },
+  {
+    "id": "whatsapp",
+    "brandName": "WhatsApp",
+    "parentCompanyId": "meta",
+    "relationship": "Controlled Brand",
+    "category": "Information Technology",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://whatsapp.com"
+  },
+  {
+    "id": "instagram-threads",
+    "brandName": "Instagram Threads",
+    "parentCompanyId": "meta",
+    "relationship": "Product Line",
+    "category": "Information Technology",
+    "sourceUrl": "https://about.fb.com/news/2023/07/introducing-threads-new-app-text-sharing/",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://threads.com"
+  },
+  {
+    "id": "playstation",
+    "brandName": "PlayStation",
+    "parentCompanyId": "6758",
+    "relationship": "Product Line",
+    "category": "Gaming",
+    "sourceUrl": "https://www.sony.com/en_us/SCA/who-we-are/overview.html",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [
+      "Sony Interactive Entertainment"
+    ],
+    "website": "https://playstation.com"
+  },
+  {
+    "id": "xbox",
+    "brandName": "Xbox",
+    "parentCompanyId": "msft",
+    "relationship": "Product Line",
+    "category": "Cloud Computing",
+    "sourceUrl": "https://www.microsoft.com/investor/reports/ar25/",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://xbox.com"
+  },
+  {
+    "id": "github",
+    "brandName": "GitHub",
+    "parentCompanyId": "msft",
+    "relationship": "Subsidiary",
+    "category": "Cloud Computing",
+    "sourceUrl": "https://www.microsoft.com/investor/reports/ar25/",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://github.com"
+  },
+  {
+    "id": "linkedin",
+    "brandName": "LinkedIn",
+    "parentCompanyId": "msft",
+    "relationship": "Subsidiary",
+    "category": "Cloud Computing",
+    "sourceUrl": "https://www.microsoft.com/investor/reports/ar25/",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://linkedin.com"
+  },
+  {
+    "id": "aws",
+    "brandName": "AWS",
+    "parentCompanyId": "amzn",
+    "relationship": "Product Line",
+    "category": "E-commerce",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://aws.amazon.com"
+  },
+  {
+    "id": "lamborghini",
+    "brandName": "Lamborghini",
+    "parentCompanyId": "vow3",
+    "relationship": "Indirect Ownership",
+    "category": "Automobiles",
+    "sourceUrl": "https://www.volkswagen-group.com/en/automobili-lamborghini-16062",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [
+      "Audi"
+    ],
+    "website": "https://lamborghini.com"
+  },
+  {
+    "id": "rolls-royce-motor-cars",
+    "brandName": "Rolls-Royce Motor Cars",
+    "parentCompanyId": "bmw",
+    "relationship": "Controlled Brand",
+    "category": "Automobiles",
+    "sourceUrl": "https://www.bmwgroup.com/en/company/brands-products.html",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://rolls-roycemotorcars.com"
+  },
+  {
+    "id": "lexus",
+    "brandName": "Lexus",
+    "parentCompanyId": "7203",
+    "relationship": "Controlled Brand",
+    "category": "Automobiles",
+    "sourceUrl": "https://global.toyota/pages/global_toyota/ir/financial-results/2026_3q_presentation_en.pdf#page=25",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://lexus.com"
+  },
+  {
+    "id": "redmi",
+    "brandName": "Redmi",
+    "parentCompanyId": "1810",
+    "relationship": "Controlled Brand",
+    "category": "Consumer Electronics",
+    "sourceUrl": "https://www.mi.com/global/promotion/2026/about-xiaomi/",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": []
+  },
+  {
+    "id": "universal-pictures",
+    "brandName": "Universal Pictures",
+    "parentCompanyId": "cmcsa",
+    "relationship": "Indirect Ownership",
+    "category": "Entertainment",
+    "sourceUrl": "https://corporate.comcast.com/company/content-experiences",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [
+      "NBCUniversal"
+    ],
+    "website": "https://universalpictures.com"
+  },
+  {
+    "id": "jaguar",
+    "brandName": "Jaguar",
+    "parentCompanyId": "tmpv",
+    "relationship": "Indirect Ownership",
+    "category": "Automobiles",
+    "sourceUrl": "https://nsearchives.nseindia.com/annual_reports/AR_29395_TMPV_2025_2026_A_21445169_15062026215933.pdf",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [
+      "Jaguar Land Rover"
+    ],
+    "website": "https://jaguar.com"
+  },
+  {
+    "id": "lego",
+    "brandName": "LEGO",
+    "parentCompanyId": null,
+    "relationship": "Unlisted",
+    "category": "Toys",
+    "sourceUrl": "https://www.lego.com/en-us/aboutus/lego-group",
+    "verifiedAt": "2026-12-30",
+    "hierarchy": [],
+    "website": "https://lego.com"
+  }
+]

@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "aapl",
+    "name": "Apple",
+    "legalName": "Apple Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "description": "Designs phones, computers and wearables and operates digital services.",
+    "aliases": [],
+    "shares": "15100000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-AAPL",
+        "ticker": "AAPL",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "AAPL",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 231.82,
+      "move": 1.84
+    }
+  },
+  {
+    "id": "msft",
+    "name": "Microsoft",
+    "legalName": "Microsoft Corporation",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Technology",
+    "industry": "Cloud Computing",
+    "description": "Builds operating systems, cloud infrastructure and productivity software.",
+    "aliases": [],
+    "shares": "7430000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-MSFT",
+        "ticker": "MSFT",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "MSFT",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 423.66,
+      "move": -0.92
+    }
+  },
+  {
+    "id": "nvda",
+    "name": "NVIDIA",
+    "legalName": "NVIDIA Corporation",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Semiconductors",
+    "industry": "Semiconductors",
+    "description": "Develops accelerated computing platforms and graphics processors.",
+    "aliases": [],
+    "shares": "24400000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-NVDA",
+        "ticker": "NVDA",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "NVDA",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 123.69,
+      "move": 3.21
+    }
+  },
+  {
+    "id": "amzn",
+    "name": "Amazon",
+    "legalName": "Amazon.com, Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Retail",
+    "industry": "E-commerce",
+    "description": "Operates online retail, logistics and cloud infrastructure businesses.",
+    "aliases": [],
+    "shares": "10500000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-AMZN",
+        "ticker": "AMZN",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "AMZN",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 210.24,
+      "move": 1.42
+    }
+  },
+  {
+    "id": "googl",
+    "name": "Alphabet",
+    "legalName": "Alphabet Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Technology",
+    "industry": "Information Technology",
+    "description": "The parent of Google operates search, advertising and cloud services.",
+    "aliases": ["Google"],
+    "shares": "12200000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-GOOGL",
+        "ticker": "GOOGL",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "GOOGL",
+        "ratio": "1",
+        "shareClass": "A"
+      },
+      {
+        "id": "XNAS-GOOG",
+        "ticker": "GOOG",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "GOOG",
+        "ratio": "1",
+        "shareClass": "C"
+      }
+    ],
+    "seed": {
+      "price": 176.92,
+      "move": -1.28
+    }
+  },
+  {
+    "id": "meta",
+    "name": "Meta Platforms",
+    "legalName": "Meta Platforms, Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Technology",
+    "industry": "Information Technology",
+    "description": "Develops social networking, messaging and immersive technology products.",
+    "aliases": ["Facebook"],
+    "shares": "2530000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-META",
+        "ticker": "META",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "META",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 581.42,
+      "move": 2.16
+    }
+  },
+  {
+    "id": "tsla",
+    "name": "Tesla",
+    "legalName": "Tesla, Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Automobiles & EVs",
+    "industry": "Electric Vehicles",
+    "description": "Manufactures electric vehicles, battery storage and solar products.",
+    "aliases": [],
+    "shares": "3210000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-TSLA",
+        "ticker": "TSLA",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "TSLA",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 325.76,
+      "move": -2.34
+    }
+  },
+  {
+    "id": "avgo",
+    "name": "Broadcom",
+    "legalName": "Broadcom Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Semiconductors",
+    "industry": "Semiconductors",
+    "description": "Designs semiconductor solutions and enterprise infrastructure software.",
+    "aliases": [],
+    "shares": "4650000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-AVGO",
+        "ticker": "AVGO",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "AVGO",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 199.13,
+      "move": 0.67
+    }
+  },
+  {
+    "id": "jpm",
+    "name": "JPMorgan Chase",
+    "legalName": "JPMorgan Chase & Co.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Financials",
+    "industry": "Banking",
+    "description": "Provides retail and investment banking services.",
+    "aliases": [],
+    "shares": "2810000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNYS-JPM",
+        "ticker": "JPM",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "JPM",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 246.3,
+      "move": 1.13
+    }
+  },
+  {
+    "id": "wmt",
+    "name": "Walmart",
+    "legalName": "Walmart Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Retail",
+    "industry": "Retail",
+    "description": "Operates retail stores, membership clubs and online marketplaces.",
+    "aliases": [],
+    "shares": "8060000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNYS-WMT",
+        "ticker": "WMT",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "WMT",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 84.92,
+      "move": -0.65
+    }
+  },
+  {
+    "id": "lly",
+    "name": "Eli Lilly",
+    "legalName": "Eli Lilly and Company",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Healthcare",
+    "industry": "Pharmaceuticals",
+    "description": "Develops and manufactures medicines.",
+    "aliases": [],
+    "shares": "950000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNYS-LLY",
+        "ticker": "LLY",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "LLY",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 714.58,
+      "move": 2.04
+    }
+  },
+  {
+    "id": "v",
+    "name": "Visa",
+    "legalName": "Visa Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Financials",
+    "industry": "Financial Services",
+    "description": "Operates a global electronic payments network.",
+    "aliases": [],
+    "shares": "1930000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNYS-V",
+        "ticker": "V",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "V",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 314.52,
+      "move": -1.64
+    }
+  },
+  {
+    "id": "xom",
+    "name": "ExxonMobil",
+    "legalName": "Exxon Mobil Corporation",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Energy",
+    "industry": "Oil and Gas",
+    "description": "Produces energy, fuels and chemical products.",
+    "aliases": [],
+    "shares": "4270000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNYS-XOM",
+        "ticker": "XOM",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "XOM",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 110.98,
+      "move": 1.48
+    }
+  },
+  {
+    "id": "cost",
+    "name": "Costco",
+    "legalName": "Costco Wholesale Corporation",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Retail",
+    "industry": "Retail",
+    "description": "Runs membership warehouse stores.",
+    "aliases": [],
+    "shares": "443000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-COST",
+        "ticker": "COST",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "COST",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 936.22,
+      "move": -0.75
+    }
+  },
+  {
+    "id": "nflx",
+    "name": "Netflix",
+    "legalName": "Netflix, Inc.",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Communication",
+    "industry": "Entertainment",
+    "description": "Provides streaming entertainment and produces original programming.",
+    "aliases": [],
+    "shares": "4210000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-NFLX",
+        "ticker": "NFLX",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "NFLX",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 88.35,
+      "move": 1.02
+    }
+  },
+  {
+    "id": "jnj",
+    "name": "Johnson & Johnson",
+    "legalName": "Johnson & Johnson",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Healthcare",
+    "industry": "Healthcare",
+    "description": "Develops medicines and medical technology.",
+    "aliases": [],
+    "shares": "2400000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNYS-JNJ",
+        "ticker": "JNJ",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "JNJ",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 154,
+      "move": -0.55
+    }
+  },
+  {
+    "id": "cmcsa",
+    "name": "Comcast",
+    "legalName": "Comcast Corporation",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Communication",
+    "industry": "Entertainment",
+    "description": "Operates broadband, entertainment and film businesses.",
+    "aliases": [],
+    "shares": "3860000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNAS-CMCSA",
+        "ticker": "CMCSA",
+        "exchange": "NASDAQ",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "CMCSA",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 41.26,
+      "move": 0.38
+    }
+  },
+  {
+    "id": "ko",
+    "name": "Coca-Cola",
+    "legalName": "The Coca-Cola Company",
+    "country": "United States",
+    "region": "North America",
+    "sector": "Consumer staples",
+    "industry": "Food and Beverages",
+    "description": "Markets nonalcoholic beverages worldwide.",
+    "aliases": [],
+    "shares": "4300000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNYS-KO",
+        "ticker": "KO",
+        "exchange": "NYSE",
+        "currency": "USD",
+        "unit": "USD",
+        "symbol": "KO",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 65.4,
+      "move": 1.02
+    }
+  },
+  {
+    "id": "reliance",
+    "name": "Reliance Industries",
+    "legalName": "Reliance Industries Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Energy",
+    "industry": "Energy",
+    "description": "Operates energy, retail and digital services businesses.",
+    "aliases": ["RIL"],
+    "shares": "13532000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-RELIANCE",
+        "ticker": "RELIANCE",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "RELIANCE.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      },
+      {
+        "id": "XBOM-500325",
+        "ticker": "500325",
+        "exchange": "BSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "RELIANCE.BO",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 1438.5,
+      "move": 1.61
+    }
+  },
+  {
+    "id": "hdfcbank",
+    "name": "HDFC Bank",
+    "legalName": "HDFC Bank Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Financials",
+    "industry": "Banking",
+    "description": "Provides personal and commercial banking across India.",
+    "aliases": ["HDFC"],
+    "shares": "15300000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-HDFCBANK",
+        "ticker": "HDFCBANK",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "HDFCBANK.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 984.76,
+      "move": -0.84
+    }
+  },
+  {
+    "id": "tcs",
+    "name": "Tata Consultancy Services",
+    "legalName": "Tata Consultancy Services Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Technology",
+    "industry": "Information Technology",
+    "description": "Delivers technology consulting and business services.",
+    "aliases": [],
+    "shares": "3620000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-TCS",
+        "ticker": "TCS",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "TCS.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 3612.4,
+      "move": 2.3
+    }
+  },
+  {
+    "id": "bhartiartl",
+    "name": "Bharti Airtel",
+    "legalName": "Bharti Airtel Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Communication",
+    "industry": "Telecommunications",
+    "description": "Provides wireless, broadband and enterprise connectivity.",
+    "aliases": ["Airtel"],
+    "shares": "5900000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-BHARTIARTL",
+        "ticker": "BHARTIARTL",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "BHARTIARTL.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 1823.65,
+      "move": 0.71
+    }
+  },
+  {
+    "id": "icicibank",
+    "name": "ICICI Bank",
+    "legalName": "ICICI Bank Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Financials",
+    "industry": "Banking",
+    "description": "Offers banking and lending services to individuals and businesses.",
+    "aliases": [],
+    "shares": "7100000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-ICICIBANK",
+        "ticker": "ICICIBANK",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "ICICIBANK.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 1315.25,
+      "move": -1.23
+    }
+  },
+  {
+    "id": "infy",
+    "name": "Infosys",
+    "legalName": "Infosys Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Technology",
+    "industry": "Information Technology",
+    "description": "Provides digital transformation and technology consulting services.",
+    "aliases": [],
+    "shares": "4150000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-INFY",
+        "ticker": "INFY",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "INFY.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 1546.6,
+      "move": 1.85
+    }
+  },
+  {
+    "id": "hindunilvr",
+    "name": "Hindustan Unilever",
+    "legalName": "Hindustan Unilever Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Consumer staples",
+    "industry": "FMCG",
+    "description": "Markets household, personal care and food products.",
+    "aliases": ["HUL"],
+    "shares": "2350000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-HINDUNILVR",
+        "ticker": "HINDUNILVR",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "HINDUNILVR.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 2312.6,
+      "move": -0.39
+    }
+  },
+  {
+    "id": "sunpharma",
+    "name": "Sun Pharma",
+    "legalName": "Sun Pharmaceutical Industries Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Healthcare",
+    "industry": "Pharmaceuticals",
+    "description": "Develops and manufactures generic and specialty medicines.",
+    "aliases": [],
+    "shares": "2400000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-SUNPHARMA",
+        "ticker": "SUNPHARMA",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "SUNPHARMA.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 1620.2,
+      "move": 1.77
+    }
+  },
+  {
+    "id": "titan",
+    "name": "Titan Company",
+    "legalName": "Titan Company Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Retail",
+    "industry": "Luxury Goods",
+    "description": "Designs and retails jewellery, watches and eyewear.",
+    "aliases": [],
+    "shares": "888000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-TITAN",
+        "ticker": "TITAN",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "TITAN.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 3562.1,
+      "move": -0.9
+    }
+  },
+  {
+    "id": "trent",
+    "name": "Trent",
+    "legalName": "Trent Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Retail",
+    "industry": "Apparel",
+    "description": "Runs fashion and lifestyle retail chains in India.",
+    "aliases": [],
+    "shares": "355000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-TRENT",
+        "ticker": "TRENT",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "TRENT.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 5308.55,
+      "move": 2.78
+    }
+  },
+  {
+    "id": "tmpv",
+    "name": "Tata Motors Passenger Vehicles",
+    "legalName": "Tata Motors Passenger Vehicles Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Automobiles & EVs",
+    "industry": "Automobiles",
+    "description": "Manufactures passenger vehicles, including electric cars.",
+    "aliases": ["Tata Motors"],
+    "shares": "3680000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-TMPV",
+        "ticker": "TMPV",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "TMPV.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 358.45,
+      "move": 0.55
+    }
+  },
+  {
+    "id": "dixon",
+    "name": "Dixon Technologies",
+    "legalName": "Dixon Technologies (India) Limited",
+    "country": "India",
+    "region": "Asia",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "description": "Manufactures electronics for consumer brands.",
+    "aliases": [],
+    "shares": "60000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XNSE-DIXON",
+        "ticker": "DIXON",
+        "exchange": "NSE",
+        "currency": "INR",
+        "unit": "INR",
+        "symbol": "DIXON.NS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 12340.2,
+      "move": 1.42
+    }
+  },
+  {
+    "id": "7203",
+    "name": "Toyota Motor",
+    "legalName": "Toyota Motor Corporation",
+    "country": "Japan",
+    "region": "Asia",
+    "sector": "Automobiles & EVs",
+    "industry": "Automobiles",
+    "description": "Manufactures cars and mobility products.",
+    "aliases": [],
+    "shares": "14900000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XTKS-7203",
+        "ticker": "7203",
+        "exchange": "TSE",
+        "currency": "JPY",
+        "unit": "JPY",
+        "symbol": "7203.T",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 2872,
+      "move": 1.54
+    }
+  },
+  {
+    "id": "6758",
+    "name": "Sony Group",
+    "legalName": "Sony Group Corporation",
+    "country": "Japan",
+    "region": "Asia",
+    "sector": "Technology",
+    "industry": "Gaming",
+    "description": "Operates gaming, electronics, imaging and entertainment businesses.",
+    "aliases": [],
+    "shares": "6100000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XTKS-6758",
+        "ticker": "6758",
+        "exchange": "TSE",
+        "currency": "JPY",
+        "unit": "JPY",
+        "symbol": "6758.T",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 3598,
+      "move": -1.6
+    }
+  },
+  {
+    "id": "1810",
+    "name": "Xiaomi",
+    "legalName": "Xiaomi Corporation",
+    "country": "Hong Kong",
+    "region": "Asia",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "description": "Builds smartphones, connected devices and electric vehicles.",
+    "aliases": [],
+    "shares": "25000000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XHKG-1810",
+        "ticker": "1810",
+        "exchange": "HKEX",
+        "currency": "HKD",
+        "unit": "HKD",
+        "symbol": "1810.HK",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 41.35,
+      "move": -0.95
+    }
+  },
+  {
+    "id": "005930",
+    "name": "Samsung Electronics",
+    "legalName": "Samsung Electronics Co., Ltd.",
+    "country": "South Korea",
+    "region": "Asia",
+    "sector": "Technology",
+    "industry": "Consumer Electronics",
+    "description": "Makes smartphones, displays, memory and other electronics.",
+    "aliases": [],
+    "shares": "5900000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XKRX-005930",
+        "ticker": "005930",
+        "exchange": "KRX",
+        "currency": "KRW",
+        "unit": "KRW",
+        "symbol": "005930.KS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 76400,
+      "move": 2.33
+    }
+  },
+  {
+    "id": "asml",
+    "name": "ASML Holding",
+    "legalName": "ASML Holding N.V.",
+    "country": "Netherlands",
+    "region": "Europe",
+    "sector": "Semiconductors",
+    "industry": "Semiconductors",
+    "description": "Builds lithography systems for chip manufacturers.",
+    "aliases": [],
+    "shares": "393000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XAMS-ASML",
+        "ticker": "ASML",
+        "exchange": "Euronext-AMS",
+        "currency": "EUR",
+        "unit": "EUR",
+        "symbol": "ASML.AS",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 734.65,
+      "move": -1.1
+    }
+  },
+  {
+    "id": "mc",
+    "name": "LVMH",
+    "legalName": "LVMH Moët Hennessy Louis Vuitton SE",
+    "country": "France",
+    "region": "Europe",
+    "sector": "Retail",
+    "industry": "Luxury Goods",
+    "description": "Manages luxury fashion, beverages, watches and cosmetics houses.",
+    "aliases": [],
+    "shares": "500000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XPAR-MC",
+        "ticker": "MC",
+        "exchange": "Euronext",
+        "currency": "EUR",
+        "unit": "EUR",
+        "symbol": "MC.PA",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 625.8,
+      "move": 1.38
+    }
+  },
+  {
+    "id": "vow3",
+    "name": "Volkswagen",
+    "legalName": "Volkswagen AG",
+    "country": "Germany",
+    "region": "Europe",
+    "sector": "Automobiles & EVs",
+    "industry": "Automobiles",
+    "description": "Manufactures passenger cars and commercial vehicles.",
+    "aliases": ["VW"],
+    "shares": "501000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XETR-VOW3",
+        "ticker": "VOW3",
+        "exchange": "Xetra",
+        "currency": "EUR",
+        "unit": "EUR",
+        "symbol": "VOW3.DE",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 103.45,
+      "move": 0.43
+    }
+  },
+  {
+    "id": "bmw",
+    "name": "BMW Group",
+    "legalName": "Bayerische Motoren Werke AG",
+    "country": "Germany",
+    "region": "Europe",
+    "sector": "Automobiles & EVs",
+    "industry": "Automobiles",
+    "description": "Manufactures premium cars and motorcycles.",
+    "aliases": [],
+    "shares": "620000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XETR-BMW",
+        "ticker": "BMW",
+        "exchange": "Xetra",
+        "currency": "EUR",
+        "unit": "EUR",
+        "symbol": "BMW.DE",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 83.45,
+      "move": -0.45
+    }
+  },
+  {
+    "id": "shel",
+    "name": "Shell",
+    "legalName": "Shell plc",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "sector": "Energy",
+    "industry": "Oil and Gas",
+    "description": "Produces and markets fuels and energy products.",
+    "aliases": [],
+    "shares": "6150000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XLON-SHEL",
+        "ticker": "SHEL",
+        "exchange": "LSE",
+        "currency": "GBP",
+        "unit": "GBp",
+        "symbol": "SHEL.L",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 2631,
+      "move": -1.54
+    }
+  },
+  {
+    "id": "hsba",
+    "name": "HSBC",
+    "legalName": "HSBC Holdings plc",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "sector": "Financials",
+    "industry": "Banking",
+    "description": "Provides international banking and financial services.",
+    "aliases": [],
+    "shares": "18000000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XLON-HSBA",
+        "ticker": "HSBA",
+        "exchange": "LSE",
+        "currency": "GBP",
+        "unit": "GBp",
+        "symbol": "HSBA.L",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 781,
+      "move": 0.85
+    }
+  },
+  {
+    "id": "vod",
+    "name": "Vodafone",
+    "legalName": "Vodafone Group Plc",
+    "country": "United Kingdom",
+    "region": "Europe",
+    "sector": "Communication",
+    "industry": "Telecommunications",
+    "description": "Provides mobile and fixed-line telecommunications services.",
+    "aliases": [],
+    "shares": "26000000000",
+    "sharesAsOf": "2026-09-30",
+    "sharesSource": "Simulated issuer data",
+    "listings": [
+      {
+        "id": "XLON-VOD",
+        "ticker": "VOD",
+        "exchange": "LSE",
+        "currency": "GBP",
+        "unit": "GBp",
+        "symbol": "VOD.L",
+        "ratio": "1",
+        "shareClass": "Ordinary"
+      }
+    ],
+    "seed": {
+      "price": 72.5,
+      "move": 1.7
+    }
+  }
+]

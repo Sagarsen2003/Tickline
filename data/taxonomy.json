@@ -1,0 +1,25 @@
+{
+  "Technology": [
+    "Artificial Intelligence",
+    "Cloud Computing",
+    "Information Technology",
+    "Cybersecurity",
+    "Consumer Electronics",
+    "Gaming"
+  ],
+  "Semiconductors": ["Semiconductors"],
+  "Communication": ["Telecommunications", "Entertainment"],
+  "Automobiles & EVs": ["Automobiles", "Electric Vehicles"],
+  "Financials": ["Banking", "Insurance", "Financial Services"],
+  "Healthcare": ["Healthcare", "Pharmaceuticals", "Biotechnology"],
+  "Energy": ["Energy", "Renewable Energy", "Oil and Gas", "Mining"],
+  "Retail": ["E-commerce", "Retail", "Apparel", "Luxury Goods"],
+  "Consumer staples": ["FMCG", "Food and Beverages"],
+  "Industrials": [
+    "Transportation",
+    "Logistics",
+    "Real Estate",
+    "Industrial Manufacturing",
+    "Aerospace"
+  ]
+}
