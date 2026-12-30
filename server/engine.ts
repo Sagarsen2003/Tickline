@@ -2,6 +2,7 @@ import { randomUUID } from "node:crypto";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import { DailyFeed, loadCloses } from "./taiwan";
+import { markPath, matchedMark } from "./marks";
 import { prioritizeLogo } from "./logos";
 import Fuse from "fuse.js";
 import { z } from "zod";
@@ -110,15 +111,20 @@ export class Engine {
     id: string,
     path: string | null,
     verified: Date | null,
+    source: string | null = null,
   ) {
     const item =
       kind === "brand"
         ? this.brands.find((b) => b.id === id)
         : this.companies.get(id);
     if (!item) return;
-    item.logoUrl = path;
+    item.logoUrl =
+      path ||
+      ("listings" in item
+        ? matchedMark(item.website, item.listings)
+        : markPath(id));
     item.logoVerifiedAt = verified?.toISOString() || null;
-    item.logoSource = path ? "Logo API · issuer domain" : null;
+    item.logoSource = source;
     if (kind === "company") {
       if (path) this.verified.add(id);
       else this.verified.delete(id);
@@ -237,7 +243,8 @@ export class Engine {
   schedule(id: string) {
     const entry = this.listings.get(id);
     if (!entry) return;
-    if (!entry.c.logoUrl && entry.c.website) prioritizeLogo(entry.c.id);
+    if (this.mode !== "mock" && !entry.c.logoVerifiedAt)
+      prioritizeLogo(entry.c.id);
     if (this.route(entry.l.exchange)) this.scheduled.add(id);
   }
   constructor(
@@ -273,7 +280,12 @@ export class Engine {
     this.verified.clear();
     const countries = new Map<string, number>();
     for (const c of companies) {
-      if (c.logoUrl) this.verified.add(c.id);
+      if (c.logoUrl && c.logoVerifiedAt) this.verified.add(c.id);
+      if (!c.logoUrl)
+        c.logoUrl =
+          this.mode === "mock"
+            ? markPath(c.listings[0].id)
+            : matchedMark(c.website, c.listings);
       countries.set(c.country, (countries.get(c.country) || 0) + 1);
       const seen = new Set<string>();
       for (const l of c.listings) {
@@ -318,6 +330,8 @@ export class Engine {
       )
       .sort((a, b) => a.brandName.localeCompare(b.brandName));
     for (const b of this.brands) {
+      if (!b.logoUrl && (this.mode === "mock" || this.mode === "directory"))
+        b.logoUrl = markPath(b.id);
       const c = this.companies.get(b.parentCompanyId || "") || null;
       this.entries.push({
         c,
@@ -338,7 +352,10 @@ export class Engine {
   }
   async init() {
     if (this.mode === "mock") {
-      this.catalog(seed, initialBrands);
+      this.catalog(
+        seed.map((c) => ({ ...c })),
+        initialBrands.map((b) => ({ ...b })),
+      );
       this.reports = reports.map((r) => ({
         ...r,
         name: this.companies.get(r.companyId)!.name,

@@ -21,7 +21,10 @@ export function Logo({ name, url }: { name: string; url?: string | null }) {
       : Array.from(name).slice(0, 2).join("")
   ).toUpperCase();
   return (
-    <span className="logo" aria-hidden>
+    <span
+      className={url?.startsWith("/api/v1/marks/") ? "logo mark" : "logo"}
+      aria-hidden
+    >
       {url && url !== failed ? (
         <img
           alt=""

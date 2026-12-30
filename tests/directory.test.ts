@@ -2,6 +2,7 @@ import { it, expect } from "vitest";
 import { consolidate } from "../server/open-directory";
 import { dailyQuote } from "../server/taiwan";
 import { logoHost, logoPath, validateLogo } from "../server/logos";
+import { markPath, matchedMark, sources, serveMark } from "../server/marks";
 import { Engine } from "../server/engine";
 const security = {
   venue: "NSE",
@@ -75,6 +76,23 @@ it("validates signed TPEx changes and dates and rejects missing or impossible cl
   });
   expect(dailyQuote({ ...r, Change: "--" }, "id", "TPEx")).toBeNull();
   expect(dailyQuote({ ...r, Close: "12" }, "id", "TPEx")).toBeNull();
+});
+it("uses known issuer and brand identities and blocks arbitrary image lookups", async () => {
+  const e = new Engine("mock");
+  await e.init();
+  for (const c of e.companies.values()) {
+    expect(c.logoUrl).toMatch(/^\/api\/v1\/marks\//);
+  }
+  expect(e.brands.every((b) => b.logoUrl)).toBe(true);
+  expect(e.brands.find((b) => b.id === "jio")?.logoUrl).toBe(markPath("jio"));
+  expect(sources("XNSE-RELIANCE")[0].url).toContain("INE002A01018");
+  expect(sources("XNAS-AAPL")[0].url).toContain("NASDAQ%3AAAPL");
+  expect(
+    matchedMark("https://example.com", [
+      { ticker: "META", exchange: "NASDAQ" },
+    ]),
+  ).toBeNull();
+  expect((await serveMark("not-a-listed-company")).status).toBe(404);
 });
 it("counts issuers once by country and once per exchange, keeps unsupported venues visible", async () => {
   const engine = new Engine("mock");

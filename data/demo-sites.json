@@ -1,0 +1,222 @@
+{
+  "XNAS-AAPL": {
+    "domain": "apple.com"
+  },
+  "XNAS-MSFT": {
+    "domain": "microsoft.com"
+  },
+  "XNAS-NVDA": {
+    "domain": "nvidia.com"
+  },
+  "XNAS-AMZN": {
+    "domain": "amazon.com"
+  },
+  "XNAS-GOOGL": {
+    "domain": "abc.xyz",
+    "preferDomain": true
+  },
+  "XNAS-META": {
+    "domain": "meta.com",
+    "icon": "https://static.xx.fbcdn.net/rsrc.php/yf/r/-7pQO6hUGK_.svg"
+  },
+  "XNAS-TSLA": {
+    "domain": "tesla.com"
+  },
+  "XNAS-AVGO": {
+    "domain": "broadcom.com"
+  },
+  "XNYS-JPM": {
+    "domain": "jpmorganchase.com",
+    "icon": "https://www.jpmorganchase.com/etc.clientlibs/cws/clientlibs/clientlib-base/resources/jpmc/images/jpmc-favicon-152.png",
+    "preferDomain": true
+  },
+  "XNYS-WMT": {
+    "domain": "walmart.com"
+  },
+  "XNYS-LLY": {
+    "domain": "lilly.com"
+  },
+  "XNYS-V": {
+    "domain": "usa.visa.com",
+    "preferDomain": true
+  },
+  "XNYS-XOM": {
+    "domain": "corporate.exxonmobil.com",
+    "icon": "https://corporate.exxonmobil.com/-/media/global/icons/logos/exxonmobillogocolor2x.png"
+  },
+  "XNAS-COST": {
+    "domain": "costco.com"
+  },
+  "XNAS-NFLX": {
+    "domain": "netflix.com"
+  },
+  "XNYS-JNJ": {
+    "domain": "jnj.com"
+  },
+  "XNAS-CMCSA": {
+    "domain": "corporate.comcast.com",
+    "icon": "https://corporate.comcast.com/resources/corporate/assets/img/favicon.png"
+  },
+  "XNYS-KO": {
+    "domain": "coca-colacompany.com"
+  },
+  "XNSE-RELIANCE": {
+    "domain": "ril.com",
+    "isin": "INE002A01018"
+  },
+  "XNSE-HDFCBANK": {
+    "domain": "hdfcbank.com",
+    "isin": "INE040A01034"
+  },
+  "XNSE-TCS": {
+    "domain": "tcs.com",
+    "isin": "INE467B01029",
+    "icon": "https://www.tcs.com/etc.clientlibs/tcs/clientlibs/clientlib-resources/resources/images/tcs_favicon_48.png"
+  },
+  "XNSE-BHARTIARTL": {
+    "domain": "airtel.in",
+    "isin": "INE397D01024"
+  },
+  "XNSE-ICICIBANK": {
+    "domain": "icicibank.com",
+    "isin": "INE090A01021"
+  },
+  "XNSE-INFY": {
+    "domain": "infosys.com",
+    "isin": "INE009A01021"
+  },
+  "XNSE-HINDUNILVR": {
+    "domain": "hul.co.in",
+    "isin": "INE030A01027"
+  },
+  "XNSE-SUNPHARMA": {
+    "domain": "sunpharma.com",
+    "isin": "INE044A01036"
+  },
+  "XNSE-TITAN": {
+    "domain": "titancompany.in",
+    "isin": "INE280A01028"
+  },
+  "XNSE-TRENT": {
+    "domain": "trentlimited.com",
+    "isin": "INE849A01020",
+    "icon": "https://trentlimited.com/cdn/shop/files/TRENT_LOGO_1_1090x_crop_top@2x.png?v=1723527862"
+  },
+  "XNSE-TMPV": {
+    "domain": "tatamotors.com",
+    "isin": "INE155A01022"
+  },
+  "XNSE-DIXON": {
+    "domain": "dixoninfo.com",
+    "isin": "INE935N01020"
+  },
+  "XTKS-7203": {
+    "domain": "global.toyota"
+  },
+  "XTKS-6758": {
+    "domain": "sony.com"
+  },
+  "XHKG-1810": {
+    "domain": "mi.com"
+  },
+  "XKRX-005930": {
+    "domain": "samsung.com",
+    "icon": "https://www.samsung.com/etc.clientlibs/samsung/clientlibs/consumer/global/clientlib-common/resources/pwa/icon/pwa_icon_192x192.png"
+  },
+  "XAMS-ASML": {
+    "domain": "asml.com"
+  },
+  "XPAR-MC": {
+    "domain": "lvmh.com"
+  },
+  "XETR-VOW3": {
+    "domain": "volkswagenag.com",
+    "icon": "https://assets.vw-mms.de/assets/images/favicons/cws/apple-touch-icon-CJFP6T5Q.png"
+  },
+  "XETR-BMW": {
+    "domain": "bmwgroup.com"
+  },
+  "XLON-SHEL": {
+    "domain": "shell.com"
+  },
+  "XLON-HSBA": {
+    "domain": "hsbc.com",
+    "icon": "https://www.hsbc.com/apple-touch-icon.png"
+  },
+  "XLON-VOD": {
+    "domain": "vodafone.com",
+    "icon": "https://www.vodafone.com/~/media/C202CC9916254ACCB647C18EC991C36B.png"
+  },
+  "redmi": {
+    "icon": "https://upload.wikimedia.org/wikipedia/commons/f/f9/REDMI_logo.svg"
+  },
+  "jio": {
+    "domain": "jio.com"
+  },
+  "westside": {
+    "domain": "westside.com"
+  },
+  "zudio": {
+    "domain": "zudio.com",
+    "icon": "https://cdn.shopify.com/s/files/1/0249/4155/9894/files/Zudio_Logo__W_1_x_H_3-05.png?v=1759468861"
+  },
+  "tanishq": {
+    "domain": "tanishq.co.in"
+  },
+  "youtube": {
+    "domain": "youtube.com",
+    "icon": "https://www.youtube.com/s/desktop/10f48ce7/img/favicon_144x144.png"
+  },
+  "instagram": {
+    "domain": "instagram.com",
+    "icon": "https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp"
+  },
+  "whatsapp": {
+    "domain": "whatsapp.com",
+    "icon": "https://static.whatsapp.net/rsrc.php/y1/r/FJbTMJqMap7.svg"
+  },
+  "instagram-threads": {
+    "domain": "threads.com",
+    "icon": "https://static.cdninstagram.com/rsrc.php/yG/r/Q7LVlwLasp7.webp"
+  },
+  "playstation": {
+    "domain": "playstation.com",
+    "icon": "https://www.playstation.com/favicon.svg"
+  },
+  "xbox": {
+    "domain": "xbox.com",
+    "icon": "https://www.xbox.com/favicon-512.png"
+  },
+  "github": {
+    "domain": "github.com",
+    "icon": "https://github.com/fluidicon.png"
+  },
+  "linkedin": {
+    "domain": "linkedin.com"
+  },
+  "aws": {
+    "domain": "aws.amazon.com",
+    "icon": "https://a0.awsstatic.com/libra-css/images/site/touch-icon-iphone-114-smile.png"
+  },
+  "lamborghini": {
+    "domain": "lamborghini.com",
+    "icon": "https://www.lamborghini.com/ico/apple-touch-icon-180x180.png"
+  },
+  "rolls-royce-motor-cars": {
+    "domain": "rolls-roycemotorcars.com"
+  },
+  "lexus": {
+    "domain": "lexus.com",
+    "icon": "https://www.lexus.com/content/dam/lexus/meta/apple-touch-icon.png"
+  },
+  "universal-pictures": {
+    "domain": "universalpictures.com",
+    "icon": "https://www.universalpictures.com/assets/static/favicon.png"
+  },
+  "jaguar": {
+    "domain": "jaguar.com"
+  },
+  "lego": {
+    "domain": "lego.com"
+  }
+}

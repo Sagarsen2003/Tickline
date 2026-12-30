@@ -1,4 +1,5 @@
 import { ZodError } from "zod";
+import { serveMark } from "../../../../server/marks";
 import { Engine } from "../../../../server/engine";
 import { ApiError, route } from "../../../../server/resources";
 
@@ -17,6 +18,10 @@ async function initialize() {
 export async function GET(request: Request) {
   const headers = { "Cache-Control": "no-store" };
   try {
+    const mark = new URL(request.url).pathname.match(
+      /^\/api\/v1\/marks\/([\w-]+)$/,
+    );
+    if (mark) return await serveMark(mark[1]);
     const engine = await (ready ??= initialize());
     await engine.poll(true);
     return Response.json(route(engine, new URL(request.url)), { headers });

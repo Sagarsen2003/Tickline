@@ -9,6 +9,7 @@ import type { Engine } from "./engine";
 import { key } from "./providers";
 import { ApiError, route } from "./resources";
 export { route };
+import { serveMark } from "./marks";
 import { sendLogo, syncLogos } from "./logos";
 
 export function createApi(
@@ -46,6 +47,18 @@ export function createApi(
       if (!allow(req)) throw new ApiError(403, "Origin rejected");
       if (req.headers.origin)
         res.setHeader("Access-Control-Allow-Origin", req.headers.origin);
+      const mark = req.url.match(/^\/api\/v1\/marks\/([\w-]+)$/);
+      if (mark && req.method === "GET") {
+        void serveMark(mark[1])
+          .then(async (response) => {
+            const bytes = Buffer.from(await response.arrayBuffer());
+            res
+              .writeHead(response.status, Object.fromEntries(response.headers))
+              .end(bytes);
+          })
+          .catch(() => res.writeHead(503).end());
+        return;
+      }
       const logo = req.url.match(
         /^\/api\/v1\/logos\/(brand|company)\/([a-zA-Z0-9._:-]{1,80})\?v=(\d+)$/,
       );

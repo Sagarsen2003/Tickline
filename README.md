@@ -136,4 +136,4 @@ See the [local coverage snapshot](docs/coverage-snapshot.md) for import results 
 
 ## Asset notes
 
-The four bundled flags use [flag-icons](https://github.com/lipis/flag-icons) under its [MIT license](public/flag-icons-LICENSE.txt). Company and brand images use [Logo API](https://logoapi.sh/terms) from source domains with initials as fallback. See [coverage notes](docs/COVERAGE.md) for licenses and attribution. Brand and exchange names are used for identification. Review trademark, market data and source republication rights before deployment.
+The four bundled flags use [flag-icons](https://github.com/lipis/flag-icons) under its [MIT license](public/flag-icons-LICENSE.txt). Company and brand images come from official websites and the logo providers listed in the coverage notes. The app displays initials when it cannot verify an image. See [coverage notes](docs/COVERAGE.md) for licenses and attribution. Brand and exchange names are used for identification. Review trademark, market data and source republication rights before deployment.

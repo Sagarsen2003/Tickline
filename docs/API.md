@@ -10,6 +10,7 @@ All routes are relative to `/api/v1`. REST uses GET and JSON. Queries accept URL
 | /overview | Markets, sectors, industries, currencies and published report rows for dashboard initialization |
 | /coverage | Unique issuer totals by country, listing and issuer totals per exchange, SME flags, company and brand image coverage, unsupported exchanges, import time and source failures |
 | /brands | Optional q, page and limit. Returns matching relationships with parent and logo fields |
+| /marks/:id | Known demo company and brand images only. The server validates provider results and returns 404 when no suitable image exists. |
 | /logos/:kind/:id | Use the exact versioned logoUrl supplied in the JSON. Returns a validated SVG or 404 for missing or expired images |
 | /search | Required q, optional region, currency, page and limit. Returns brand and company pairs. A private brand has a null company. |
 | /companies | Paginated peer snapshot with the filters below |

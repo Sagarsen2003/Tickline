@@ -7,10 +7,11 @@ import { setTimeout as sleep } from "node:timers/promises";
 const day = 86400000;
 const priority = new Set<string>();
 let running = false;
-let blockedUntil = 0;
+const blockedUntil = new Map<string, number>();
 type Target = {
   id: string;
-  website: string;
+  website: string | null;
+  isin?: string | null;
   logoAttempts: number;
   kind: "company" | "brand";
   name: string;
@@ -70,19 +71,24 @@ export async function validateLogo(bytes: Buffer) {
   const stats = await image.stats();
   if (!stats.channels.some((ch) => ch.max > ch.min)) throw Error("Empty image");
 }
-async function retrieve(host: string) {
-  // Only the fixed logo provider receives requests. The website value is a domain key.
-  const url = "https://logoapi.sh/" + host + ".svg?fallback=404";
+async function retrieve(url: string) {
+  const provider = new URL(url).hostname;
+  if ((blockedUntil.get(provider) || 0) > Date.now())
+    throw Error("Provider throttled");
   const response = await fetch(url, {
     redirect: "error",
     signal: AbortSignal.timeout(9000),
   });
   if (response.status === 429)
-    blockedUntil =
+    blockedUntil.set(
+      provider,
       Date.now() +
-      1000 * Math.max(60, Number(response.headers.get("retry-after")) || 60);
+        1000 * Math.max(60, Number(response.headers.get("retry-after")) || 60),
+    );
   if (
     !response.ok ||
+    (response.headers.has("x-logo-fallback") &&
+      response.headers.get("x-logo-fallback") !== "favicon") ||
     !response.headers.get("content-type")?.startsWith("image/svg+xml") ||
     !response.body
   )
@@ -113,20 +119,35 @@ type Notify = (
   id: string,
   path: string | null,
   verified: Date | null,
+  source: string | null,
 ) => void;
 async function resolve(t: Target, ambiguous: Set<string>, notify: Notify) {
   if (!db) return;
   const host = logoHost(t.website);
   let result;
-  try {
-    if (host && !ambiguous.has(host)) result = await retrieve(host);
-  } catch {
-    /* Retry below. */
+  const urls: string[] = [];
+  if (t.isin && /^INE[A-Z0-9]{4}01\d{3}$/.test(t.isin))
+    urls.push(
+      "https://company-logo.shareperks.in/logo/" + t.isin + "/icon.svg",
+    );
+  if (host && !ambiguous.has(host))
+    urls.push("https://logoapi.sh/" + host + ".svg");
+  for (const url of urls) {
+    try {
+      result = await retrieve(url);
+      break;
+    } catch {
+      /* Try another verified identifier. */
+    }
   }
   const verified = result ? new Date() : null;
   const fields = {
     logoUrl: result?.url || null,
-    logoSource: result ? "Logo API · issuer domain" : null,
+    logoSource: result
+      ? result.url.startsWith("https://company-logo.")
+        ? "SharePerks · ISIN"
+        : "Logo API · issuer domain"
+      : null,
     logoVerifiedAt: verified,
     logoType: result ? "image/svg+xml" : null,
     logoBytes: result ? new Uint8Array(result.bytes) : null,
@@ -144,16 +165,16 @@ async function resolve(t: Target, ambiguous: Set<string>, notify: Notify) {
       ? await db.company.updateMany({ where, data: fields })
       : await db.brand.updateMany({ where, data: fields });
   if (saved.count)
-    notify(t.kind, t.id, logoPath(t.kind, t.id, verified), verified);
+    notify(
+      t.kind,
+      t.id,
+      logoPath(t.kind, t.id, verified),
+      verified,
+      fields.logoSource,
+    );
 }
 export async function syncLogos(notify: Notify = () => {}) {
-  if (
-    !db ||
-    running ||
-    Date.now() < blockedUntil ||
-    process.env.LOGO_SYNC === "0"
-  )
-    return;
+  if (!db || running || process.env.LOGO_SYNC === "0") return;
   running = true;
   try {
     const ambiguous = new Set<string>(),
@@ -186,14 +207,17 @@ export async function syncLogos(notify: Notify = () => {}) {
     const wanted = Array.from(priority).slice(0, 20);
     wanted.forEach((id) => priority.delete(id));
     const work = await db.$queryRaw<Target[]>`
- SELECT 'company' AS kind,c.id,c.website,c."logoAttempts",c."displayName" AS name
- FROM "Company" c WHERE c.active AND c.website IS NOT NULL AND (c."logoNextAttempt" IS NULL OR c."logoNextAttempt" <= NOW())
+ SELECT 'company' AS kind,c.id,c.website,c."logoAttempts",c."displayName" AS name, s.isin
+ FROM "Company" c LEFT JOIN LATERAL (SELECT isin FROM "Listing" WHERE active AND "companyId"=c.id AND exchange IN ('NSE','BSE') AND isin LIKE 'INE____01%' ORDER BY "isPrimaryListing" DESC LIMIT 1) s ON true WHERE c.active AND (c.website IS NOT NULL OR s.isin IS NOT NULL) AND (c."logoNextAttempt" IS NULL OR c."logoNextAttempt" <= NOW())
  ORDER BY (c.id=ANY(${wanted}::text[])) DESC, (c."logoVerifiedAt" IS NOT NULL) DESC, c."logoNextAttempt" NULLS FIRST,
  EXISTS(SELECT 1 FROM "Brand" b WHERE b."parentCompanyId"=c.id) DESC,
  (SELECT COUNT(*) FROM "Listing" l WHERE l."companyId"=c.id AND l.active) DESC, c.id LIMIT 45`;
-    const queue = [...ready, ...work];
+    const queue = [
+      ...work.filter((c) => wanted.includes(c.id)),
+      ...ready,
+      ...work.filter((c) => !wanted.includes(c.id)),
+    ];
     for (let i = 0; i < queue.length; i += 3) {
-      if (Date.now() < blockedUntil) break;
       await Promise.all([
         sleep(4500),
         ...queue

@@ -21,6 +21,19 @@ try {
   const shot = async (name) => {
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(400);
+    await page.waitForFunction(
+      () =>
+        [...document.querySelectorAll(".logo img")].every(
+          (img) =>
+            img.closest("details:not([open])") ||
+            !img.checkVisibility() ||
+            !img.getClientRects().length ||
+            img.getBoundingClientRect().top >= innerHeight ||
+            img.complete,
+        ),
+      null,
+      { timeout: 15000 },
+    );
     await page.screenshot({
       path: dir + "/" + name + ".png",
       animations: "disabled",
@@ -34,6 +47,7 @@ try {
   assert.equal((await getHealth.json()).mode, "mock");
   const first = await page.locator(".stock .cell-price").first().innerText();
   await shot("dashboard");
+  assert.ok((await page.locator(".stock .logo img").count()) >= 6);
   const search = page.getByLabel("Search companies and brands");
   await search.fill("Jio");
   await page.locator(".hit").first().waitFor();
